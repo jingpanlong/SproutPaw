@@ -1,0 +1,15 @@
+{
+  "name": "sproutpaw-artwork",
+  "private": true,
+  "version": "4.3.0",
+  "description": "Optional character and UI asset generator for SproutPaw",
+  "scripts": {
+    "preview": "sh film.sh",
+    "art": "node pack.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "sharp": "0.35.6",
+    "pngjs": "7.0.0"
+  }
+}

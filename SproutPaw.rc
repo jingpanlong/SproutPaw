@@ -1,0 +1,29 @@
+#pragma code_page(65001)
+1 ICON "SproutPaw.ico"
+1 24 "SproutPaw.manifest"
+101 RCDATA "art.bin"
+1 VERSIONINFO
+ FILEVERSION 4,3,0,0
+ PRODUCTVERSION 4,3,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "FileDescription", "芽团 · 桌面跟随小猫\0"
+   VALUE "FileVersion", "4.3.0\0"
+   VALUE "OriginalFilename", "SproutPaw-4.3.exe\0"
+   VALUE "ProductName", "芽团 SproutPaw\0"
+   VALUE "ProductVersion", "4.3.0\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END
